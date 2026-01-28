@@ -1,0 +1,11 @@
+{
+  "[solidity]": {
+    "editor.defaultFormatter": "nomicfoundation.hardhat-solidity",
+    "editor.formatOnSave": true
+  },
+  "solidity.compileUsingRemoteVersion": "0.8.24",
+  "solidity.remappings": [
+    "@chainlink=lib/chainlink-brownie-contracts"
+  ],
+  "nomicfoundation.hardhat-solidity.enabled": true
+}
